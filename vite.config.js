@@ -1,4 +1,7 @@
-import { defineConfig } from "vite";
+export default defineConfig({
+  base: './',
+  plugins: [react()],
+})
 import react from "@vitejs/plugin-react";
 
 // During local development, Vite runs on its own port and proxies
